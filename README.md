@@ -96,6 +96,10 @@ description: "A useful library"
 
 For Emacs/CIDER users, see [clj-doc-browse.el](https://github.com/dcj/clj-doc-browse-el) which provides `M-x clj-doc-browse` for rendered Markdown viewing with source link navigation.
 
+## AI assistant integration
+
+With [Claude Code](https://claude.com/claude-code) and [clojure-mcp](https://github.com/nicpjocson/clojure-mcp), a `/deps-docs` skill can query these docs via the nREPL connection. This lets the AI assistant read your dependency APIs directly instead of relying on training data. See the [codox-md README](https://github.com/dcj/codox-md#ai-assistant-integration-claude-code) for setup details.
+
 ## Related projects
 
 - [codox-md](https://github.com/dcj/codox-md) — Generates the Markdown docs at build time
