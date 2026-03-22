@@ -1,6 +1,6 @@
 # clj-doc-browse
 
-[![Clojars Project](https://img.shields.io/clojars/v/io.github.dcj/clj-doc-browse.svg)](https://clojars.org/io.github.dcj/clj-doc-browse)
+[![Clojars Project](https://img.shields.io/clojars/v/com.dcj/clj-doc-browse.svg)](https://clojars.org/com.dcj/clj-doc-browse)
 
 Runtime classpath-based documentation browser for Clojure libraries that embed Markdown docs in their JARs.
 
@@ -14,7 +14,7 @@ Add to your `:dev` or `:nrepl` alias:
 
 ```clojure
 ;; deps.edn
-:nrepl {:extra-deps {io.github.dcj/clj-doc-browse {:mvn/version "0.1.0"}
+:nrepl {:extra-deps {com.dcj/clj-doc-browse {:mvn/version "0.1.0"}
                      ;; ... other dev deps
                      }}
 ```
@@ -26,11 +26,11 @@ From the REPL:
 
 ;; What libraries have embedded docs?
 (docs/libraries)
-;; => [{:name "io.github.dcj/codox-md", :version "0.1.0-SNAPSHOT", ...}
+;; => [{:name "com.dcj/codox-md", :version "0.1.0-SNAPSHOT", ...}
 ;;     {:name "com.example/my-lib", :version "1.0.0", ...}]
 
 ;; List documented namespaces for a library
-(docs/namespaces "io.github.dcj/codox-md")
+(docs/namespaces "com.dcj/codox-md")
 ;; => ["codox.md.build" "codox.writer.markdown"]
 
 ;; Read the docs for a namespace
