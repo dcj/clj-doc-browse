@@ -103,4 +103,4 @@ For Emacs/CIDER users, see [clj-doc-browse.el](https://github.com/dcj/clj-doc-br
 
 Copyright (C) 2026 Clark Communications Corporation
 
-MIT License
+[MIT License](LICENSE)
